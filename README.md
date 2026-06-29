@@ -14,10 +14,8 @@ An Adobe After Effects panel for video files that contain more than one embedded
 ## Requirements
 
 - After Effects 15.0 or newer (CEP 6)
-- Windows or macOS. macOS support is new and not yet tested on real hardware.
-- Nothing else to install. FFmpeg and the panel fonts are bundled in the extension.
-
-On Apple Silicon Macs, the bundled FFmpeg is Intel and runs under Rosetta 2. If it does not launch, install Rosetta (`softwareupdate --install-rosetta`) or point the Settings folder at a native FFmpeg.
+- Windows or macOS (Intel and Apple Silicon). macOS support is new and not yet tested on real hardware.
+- Nothing else to install. FFmpeg and the panel fonts are bundled in the extension. Apple Silicon Macs run a native build, so no Rosetta is needed.
 
 ## Download
 

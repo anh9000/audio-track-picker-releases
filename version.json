@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/anh9000/audio-track-picker-releases/releases/tag/v0.3.0",
-  "notes": "Self-contained signed build. FFmpeg and fonts are bundled, so nothing needs to be installed."
+  "version": "0.4.0",
+  "url": "https://github.com/anh9000/audio-track-picker-releases/releases/tag/v0.4.0",
+  "notes": "Adds macOS support (new). FFmpeg and fonts are bundled, so nothing needs to be installed."
 }

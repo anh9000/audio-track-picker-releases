@@ -14,8 +14,10 @@ An Adobe After Effects panel for video files that contain more than one embedded
 ## Requirements
 
 - After Effects 15.0 or newer (CEP 6)
-- Windows. The current build is Windows only.
+- Windows or macOS. macOS support is new and not yet tested on real hardware.
 - Nothing else to install. FFmpeg and the panel fonts are bundled in the extension.
+
+On Apple Silicon Macs, the bundled FFmpeg is Intel and runs under Rosetta 2. If it does not launch, install Rosetta (`softwareupdate --install-rosetta`) or point the Settings folder at a native FFmpeg.
 
 ## Download
 
@@ -26,7 +28,9 @@ Get the latest signed `.zxp` from the [Releases page](https://github.com/anh9000
 Choose one:
 
 - Install the `.zxp` with a ZXP installer (for example ZXPInstaller or Anastasiy's Extension Manager).
-- Or unzip the `.zxp` into the CEP extensions folder: `%APPDATA%\Adobe\CEP\extensions\AudioTrackPicker`
+- Or unzip the `.zxp` into the CEP extensions folder:
+  - Windows: `%APPDATA%\Adobe\CEP\extensions\AudioTrackPicker`
+  - macOS: `~/Library/Application Support/Adobe/CEP/extensions/AudioTrackPicker`
 
 Then open it from After Effects: Window > Extensions > Audio Track Picker.
 
@@ -35,3 +39,13 @@ Then open it from After Effects: Window > Extensions > Audio Track Picker.
 1. In the Project panel, select a video footage item that has two or more audio tracks.
 2. Click Read selected clip.
 3. Preview each track, then Extract audio to .wav or Rebuild clip to keep only the track you picked. The result imports into your project.
+
+## Reporting issues
+
+macOS support is new. If a track will not read or anything looks wrong, please open an issue with:
+
+- The panel log: open Log in the header, then Copy or Export, and paste or attach it.
+- A screenshot of the panel.
+- Your system (Windows or macOS, and Intel or Apple Silicon) and After Effects version.
+
+Open issues at https://github.com/anh9000/audio-track-picker-releases/issues
